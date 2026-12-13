@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="483" viewBox="0 0 1100 483" role="img" aria-labelledby="title desc">
+<title id="title">A cell with a one-tick reporting delay</title>
+<desc id="desc">Read each tick downward. For a one-wire gate, prepare a Bell pair on A and B two ticks early, apply the gate on B one tick early, and Bell-measure the old output with A in layer t. Layer t plus one transfers the state out of B before the adversary sees the list for layer t. With zero delay the same list arrives one slot earlier.</desc>
+<rect width="1100" height="483" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#152938" stroke-linecap="round" stroke-linejoin="round">
+<path d="M17 65L1083 65" fill="none" stroke="#152938" stroke-width="2.4"/>
+<path d="M165 16L165 424" fill="none" stroke="#b7c4c9" stroke-width="2"/>
+<text x="280" y="43" text-anchor="middle" font-size="29" font-weight="700" fill="#152938">t − 2</text>
+<text x="509" y="43" text-anchor="middle" font-size="29" font-weight="700" fill="#152938">t − 1</text>
+<path d="M394 18L394 424" fill="none" stroke="#b7c4c9" stroke-width="1.5"/>
+<text x="738" y="43" text-anchor="middle" font-size="29" font-weight="700" fill="#152938">t</text>
+<path d="M623 18L623 424" fill="none" stroke="#b7c4c9" stroke-width="1.5"/>
+<text x="967" y="43" text-anchor="middle" font-size="29" font-weight="700" fill="#152938">t + 1</text>
+<path d="M852 18L852 424" fill="none" stroke="#b7c4c9" stroke-width="1.5"/>
+<text x="20" y="43" text-anchor="start" font-size="25" font-weight="700" fill="#152938">Tick</text>
+<text x="20" y="108" text-anchor="start" font-size="24" font-weight="700" fill="#152938">Layer</text>
+<text x="20" y="145" text-anchor="start" font-size="22" font-weight="400" fill="#536572">Cell sites</text>
+<text x="20" y="176" text-anchor="start" font-size="22" font-weight="400" fill="#536572">A and B</text>
+<text x="280" y="107" text-anchor="middle" font-size="24" font-weight="700" fill="#075962">Prepare pair</text>
+<text x="509" y="107" text-anchor="middle" font-size="24" font-weight="700" fill="#075962">Apply gate</text>
+<text x="738" y="107" text-anchor="middle" font-size="24" font-weight="700" fill="#075962">Transfer in</text>
+<text x="967" y="107" text-anchor="middle" font-size="24" font-weight="700" fill="#075962">Transfer out</text>
+<path d="M280 160L738 160" fill="none" stroke="#152938" stroke-width="3"/>
+<path d="M280 221L967 221" fill="none" stroke="#152938" stroke-width="3"/>
+<rect x="245" y="134" width="70" height="113" rx="8" fill="#e4f1f0" stroke="#075962" stroke-width="3"/>
+<text x="280" y="168" text-anchor="middle" font-size="23" font-weight="700" fill="#075962">A</text>
+<text x="280" y="229" text-anchor="middle" font-size="23" font-weight="700" fill="#075962">B</text>
+<path d="M280 177L280 204" fill="none" stroke="#075962" stroke-width="2.5"/>
+<rect x="480" y="196" width="58" height="50" rx="5" fill="#ffffff" stroke="#152938" stroke-width="3"/>
+<text x="509" y="229" text-anchor="middle" font-size="24" font-weight="700" fill="#152938">U</text>
+<rect x="689" y="137" width="98" height="46" rx="5" fill="#075962" stroke="none" stroke-width="0"/>
+<text x="738" y="168" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Bell</text>
+<rect x="918" y="198" width="98" height="46" rx="5" fill="#075962" stroke="none" stroke-width="0"/>
+<text x="967" y="229" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Bell</text>
+<rect x="678" y="198" width="120" height="46" rx="6" fill="#e4f1f0" stroke="#075962" stroke-width="2.3"/>
+<text x="738" y="229" text-anchor="middle" font-size="22" font-weight="700" fill="#075962">Data</text>
+<text x="967" y="168" text-anchor="middle" font-size="23" font-weight="700" fill="#536572">Cell retired</text>
+<text x="280" y="279" text-anchor="middle" font-size="22" font-weight="400" fill="#152938">On A and B</text>
+<text x="509" y="279" text-anchor="middle" font-size="22" font-weight="400" fill="#152938">U acts on B</text>
+<text x="738" y="279" text-anchor="middle" font-size="22" font-weight="400" fill="#152938">Old output + A</text>
+<text x="967" y="279" text-anchor="middle" font-size="22" font-weight="400" fill="#152938">B + next input</text>
+<path d="M17 298L1083 298" fill="none" stroke="#b7c4c9" stroke-width="2"/>
+<rect x="17" y="370" width="1066" height="55" rx="0" fill="#f2f5f6" stroke="none" stroke-width="0"/>
+<text x="20" y="342" text-anchor="start" font-size="22" font-weight="700" fill="#152938">Report d = 1</text>
+<text x="20" y="408" text-anchor="start" font-size="24" font-weight="700" fill="#152938">Fault</text>
+<text x="280" y="341" text-anchor="middle" font-size="23" font-weight="400" fill="#152938">List for t − 3*</text>
+<text x="280" y="407" text-anchor="middle" font-size="23" font-weight="400" fill="#152938">Slot t − 2</text>
+<text x="509" y="341" text-anchor="middle" font-size="23" font-weight="400" fill="#152938">List for t − 2</text>
+<text x="509" y="407" text-anchor="middle" font-size="23" font-weight="400" fill="#152938">Slot t − 1</text>
+<path d="M394 371L394 424" fill="none" stroke="#b7c4c9" stroke-width="1.5"/>
+<text x="738" y="341" text-anchor="middle" font-size="23" font-weight="400" fill="#152938">List for t − 1</text>
+<text x="738" y="407" text-anchor="middle" font-size="23" font-weight="400" fill="#152938">Slot t</text>
+<path d="M623 371L623 424" fill="none" stroke="#b7c4c9" stroke-width="1.5"/>
+<rect x="864" y="308" width="206" height="48" rx="4" fill="#e4f1f0" stroke="#075962" stroke-width="2.5"/>
+<text x="967" y="341" text-anchor="middle" font-size="23" font-weight="700" fill="#075962">List for t</text>
+<text x="967" y="407" text-anchor="middle" font-size="23" font-weight="400" fill="#152938">Slot t + 1</text>
+<path d="M852 371L852 424" fill="none" stroke="#b7c4c9" stroke-width="1.5"/>
+<path d="M165 371L165 424" fill="none" stroke="#b7c4c9" stroke-width="2"/>
+<text x="20" y="463" text-anchor="start" font-size="21" font-weight="400" fill="#536572">* No report if t = 3.</text>
+<text x="1080" y="463" text-anchor="end" font-size="22" font-weight="700" fill="#075962">At d = 0 the list for layer t arrives before slot t.</text>
+</g>
+</svg>

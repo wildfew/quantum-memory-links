@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="525" viewBox="0 0 1100 525" role="img" aria-labelledby="title desc">
+<title id="title">Testing a route before selecting jobs</title>
+<desc id="desc">At an interior vertex, incoming Bell halves occupy one diagonal of a two by two array and outgoing halves the other. Untested halves undergo one Bell measurement. The other halves are measured separately for Pauli tests. A route is proposed before measurement. The controller uses flags and holds a lottery after the fault in slot t.</desc>
+<rect width="1100" height="525" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#152938" stroke-linecap="round" stroke-linejoin="round">
+<text x="20" y="39" text-anchor="start" font-size="28" font-weight="700" fill="#152938">One interior vertex</text>
+<text x="531" y="39" text-anchor="start" font-size="28" font-weight="700" fill="#152938">When a job can be selected</text>
+<path d="M495 17L495 505" fill="none" stroke="#b7c4c9" stroke-width="2"/>
+<text x="244" y="94" text-anchor="middle" font-size="24" font-weight="700" fill="#075962">Bell measurement</text>
+<rect x="102" y="127" width="284" height="201" rx="5" fill="#ffffff" stroke="#b7c4c9" stroke-width="2"/>
+<rect x="126" y="142" width="236" height="76" rx="12" fill="#e4f1f0" stroke="#075962" stroke-width="3"/>
+<path d="M170 180L318 180" fill="none" stroke="#075962" stroke-width="4"/>
+<path d="M170 180L170 277" fill="none" stroke="#b7c4c9" stroke-width="2" stroke-dasharray="3 6"/>
+<path d="M318 180L318 277" fill="none" stroke="#b7c4c9" stroke-width="2" stroke-dasharray="3 6"/>
+<path d="M170 277L318 277" fill="none" stroke="#b7c4c9" stroke-width="2" stroke-dasharray="3 6"/>
+<circle cx="170" cy="180" r="30" fill="#075962" stroke="#075962" stroke-width="3"/>
+<text x="170" y="188" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">In</text>
+<rect x="288" y="152" width="60" height="56" rx="4" fill="#075962" stroke="#075962" stroke-width="3"/>
+<text x="318" y="188" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Out</text>
+<rect x="140" y="249" width="60" height="56" rx="4" fill="#ffffff" stroke="#536572" stroke-width="3"/>
+<text x="170" y="285" text-anchor="middle" font-size="22" font-weight="700" fill="#536572">Out</text>
+<circle cx="318" cy="277" r="30" fill="#ffffff" stroke="#536572" stroke-width="3"/>
+<text x="318" y="285" text-anchor="middle" font-size="22" font-weight="700" fill="#536572">In</text>
+<path d="M170 313L170 351" fill="none" stroke="#536572" stroke-width="2.6"/>
+<path d="M164.4 343L170 351L175.6 343" fill="none" stroke="#536572" stroke-width="2.6"/>
+<path d="M318 313L318 351" fill="none" stroke="#536572" stroke-width="2.6"/>
+<path d="M312.4 343L318 351L323.6 343" fill="none" stroke="#536572" stroke-width="2.6"/>
+<path d="M244 106L244 135" fill="none" stroke="#075962" stroke-width="2.6"/>
+<path d="M238.4 127L244 135L249.6 127" fill="none" stroke="#075962" stroke-width="2.6"/>
+<text x="244" y="379" text-anchor="middle" font-size="24" font-weight="700" fill="#152938">Separate Pauli tests</text>
+<text x="244" y="423" text-anchor="middle" font-size="22" font-weight="400" fill="#152938">Each test also uses the matching half</text>
+<text x="244" y="452" text-anchor="middle" font-size="22" font-weight="400" fill="#152938">at the neighboring vertex.</text>
+<path d="M557 88L557 409" fill="none" stroke="#b7c4c9" stroke-width="3.5"/>
+<circle cx="557" cy="82" r="10" fill="#ffffff" stroke="#075962" stroke-width="3"/>
+<text x="600" y="84" text-anchor="start" font-size="25" font-weight="700" fill="#075962">Before testing</text>
+<text x="600" y="116" text-anchor="start" font-size="22" font-weight="400" fill="#152938">Prepare two Bell copies per edge.</text>
+<text x="600" y="145" text-anchor="start" font-size="22" font-weight="400" fill="#152938">Propose a destination and route.</text>
+<path d="M557 113L557 151" fill="none" stroke="#536572" stroke-width="2.4"/>
+<path d="M552.1 144L557 151L561.9 144" fill="none" stroke="#536572" stroke-width="2.4"/>
+<circle cx="557" cy="200" r="10" fill="#ffffff" stroke="#075962" stroke-width="3"/>
+<text x="600" y="202" text-anchor="start" font-size="25" font-weight="700" fill="#075962">Layer t</text>
+<text x="600" y="234" text-anchor="start" font-size="22" font-weight="400" fill="#152938">Test one copy per edge. In parallel,</text>
+<text x="600" y="263" text-anchor="start" font-size="22" font-weight="400" fill="#152938">Bell-measure untested interior halves.</text>
+<path d="M557 231L557 269" fill="none" stroke="#536572" stroke-width="2.4"/>
+<path d="M552.1 262L557 269L561.9 262" fill="none" stroke="#536572" stroke-width="2.4"/>
+<rect x="518" y="288" width="567" height="102" rx="0" fill="#f2f5f6" stroke="none" stroke-width="0"/>
+<path d="M557 288L557 391" fill="none" stroke="#b7c4c9" stroke-width="3.5"/>
+<rect x="547" y="307" width="20" height="20" rx="0" fill="#ffffff" stroke="#152938" stroke-width="3"/>
+<text x="600" y="318" text-anchor="start" font-size="25" font-weight="700" fill="#152938">Fault slot t</text>
+<text x="600" y="350" text-anchor="start" font-size="22" font-weight="400" fill="#152938">Endpoints, waiting data and return</text>
+<text x="600" y="379" text-anchor="start" font-size="22" font-weight="400" fill="#152938">pairs are all exposed.</text>
+<path d="M557 348L557 386" fill="none" stroke="#536572" stroke-width="2.4"/>
+<path d="M552.1 379L557 386L561.9 379" fill="none" stroke="#536572" stroke-width="2.4"/>
+<circle cx="557" cy="427" r="10" fill="#075962" stroke="#075962" stroke-width="3"/>
+<text x="600" y="429" text-anchor="start" font-size="25" font-weight="700" fill="#075962">Layer t + 1 and later</text>
+<text x="600" y="461" text-anchor="start" font-size="22" font-weight="400" fill="#152938">Qualify jobs and draw a lottery.</text>
+<text x="600" y="490" text-anchor="start" font-size="22" font-weight="400" fill="#152938">Assign gates only to selected jobs.</text>
+</g>
+</svg>

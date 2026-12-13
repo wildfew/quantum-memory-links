@@ -1,6 +1,8 @@
 # Optimal long-range link counts for quantum memories with secret matchings
 
-This repository contains ten finite checks for the paper. They explore how the timing of link reports affects a cut, how private choices affect fault probabilities, and how to route and teleport qubits on small layouts.
+Read the [manuscript](Quantum-memory-links-submission.md) or download the [submission ZIP](https://github.com/wildfew/quantum-memory-links/raw/main/quantum-memory-links-github.zip) with the manuscript, figures and verification scripts.
+
+The repository contains ten finite checks for the paper. They explore how the timing of link reports affects a cut, how private choices affect fault probabilities, and how to route and teleport qubits on small layouts.
 
 ## Quick start
 
